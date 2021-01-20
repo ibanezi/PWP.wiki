@@ -91,7 +91,8 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*  
+:pencil2: *Write here your description*
+  
 CalorieTracker API provides several functionalities for keeping track of eaten or planned meals and enables retrieving related nutritional information on them. The API allows for creating meals either from singular ingredients or from a collection of ingredients and saves these on a per-user level. Furthermore, ingredients can be assigned all or some nutrients which are then made easily available through the API.  
 CalorieTracker is best used as a solid base for creating more complex applications which would benefit from tracking and querying nutritional information for their users. Possible use cases could be varying fitness applications and meal planners.
 
@@ -184,6 +185,15 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 :pencil2: *Write here your text*
+  
+**Use case A**  
+A fitness application is created to track users' daily exercise and calories burned. The application also needs information about calorie intake and nutrient content of consumed foods, which our API can provide. The application would have an emphasis on balancing calories burned and consumed, and maintaining nutrients according to exercise schedules. Types of foods or meal composition would be less relevant information for the application.
+  
+**Use case B**  
+A meal planning application is used to provide suggestions for weekly meals based on users' dietary preferences. Application focuses on searching and building a variety of balanced recipes for their users to try. They handle recipes as meals in our API and can retrieve the nutritional information for all included ingredients easily.
+  
+**Use case C**  
+A CSE student wants to track how their eating habits evolve during years of studying. They first create a simple interface for inputting meals by name, portion size and calories. Later on, they improve the interface in usability and also decided to add options for inputting nutrients as well. Nearing the end of their studies, a final version of the interface is made, which creates graphs from calorie intake and ratios of protein, carbohydrates and fats in meals. The student was able to keep using the same API since it does not enforce strict limitations to data, in order to allow different use cases more easily.
 
 
 
