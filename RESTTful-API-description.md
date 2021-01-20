@@ -91,7 +91,10 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: *Write here your description*  
+CalorieTracker API provides several functionalities for keeping track of eaten or planned meals and enables retrieving related nutritional information on them. The API allows for creating meals either from singular ingredients or from a collection of ingredients and saves these on a per-user level. Furthermore, ingredients can be assigned all or some nutrients which are then made easily available through the API.  
+CalorieTracker is best used as a solid base for creating more complex applications which would benefit from tracking and querying nutritional information for their users. Possible use cases could be varying fitness applications and meal planners.
+
 
 ## Main concepts and relations
 ---
