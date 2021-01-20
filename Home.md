@@ -1,9 +1,8 @@
 |**Programmable Web Project** <br/>   *Spring 2021*||
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
-|**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
+|**CalorieTracker** |    |                       
+|Author 1 name|Bekim Abazi        |                 
+|Author 2 name|Miika Kylander         |                
+|Author 3 name|Niklas Riikonen         |                   
 |Evaluation mode |      |                   
