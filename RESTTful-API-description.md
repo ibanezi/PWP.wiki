@@ -145,7 +145,9 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
+The CalorieTracker API keeps list of users and ingredients. Each user has a name, the number of calories they have eaten during the day, ingredients, and meals that can consist of multiple ingredients. Each ingredient in the API has serving size, calories, and possibly proteins, fats and carbs. This makes it possible for the user to keep track of the amount of macronutriens they have eaten.
 
+![](https://cdn.discordapp.com/attachments/801519633554735164/801519678916132894/Untitled_Diagram.png)
 
 ## API uses
 ---
@@ -238,7 +240,9 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
+Foodpoint (https://github.com/FMFluke/PWP-Foodpoint) is an API similar to CalorieTracker API. With Foodpoint API users can keep track of their favourite recipes and rate them.
 
+Another API similar to CalorieTracker is MyFitnessPal (https://www.myfitnesspal.com/). MyFitnessPal is a successful commercial product that focuses on tracking calories. Note: The API is only accessible for developers.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
