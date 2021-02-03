@@ -240,15 +240,15 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
-Foodpoint (https://github.com/FMFluke/PWP-Foodpoint) is an API similar to CalorieTracker API. With Foodpoint API users can keep track of their favourite recipes and rate them.
+Foodpoint (https://github.com/FMFluke/PWP-Foodpoint) is an API similar to CalorieTracker API. With Foodpoint API users can keep track of their favourite recipes and rate them. The API utilizes hypermedia resources and is built according REST principals.
 
 Another API similar to CalorieTracker is MyFitnessPal (https://www.myfitnesspal.com/). MyFitnessPal is a successful commercial product that focuses on tracking calories. Note: The API is only accessible for developers.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Overview, API uses|Niklas|2| 
+|Main concepts and relations, Related work|Bekim|2| 
+|Planning|All|4| 
 |||| 
 |||| 
