@@ -145,7 +145,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
-The CalorieTracker API keeps list of users and ingredients. Each user has a name, the number of calories they have eaten during the day, ingredients, and meals that can consist of multiple ingredients. Each ingredient in the API has serving size, calories, and possibly proteins, fats and carbs. This makes it possible for the user to keep track of the amount of macronutriens they have eaten.
+The CalorieTracker API keeps list of users and ingredients. Each user has a name, the total number of calories they have eaten, ingredients, and meals that can consist of multiple ingredients. Each ingredient consists of serving size, calories, proteins, fats and carbs. This makes it possible for the user to keep track of the amount of macronutrients they have eaten.
 
 ![](https://cdn.discordapp.com/attachments/801519633554735164/801519678916132894/Untitled_Diagram.png)
 
