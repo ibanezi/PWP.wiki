@@ -121,6 +121,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|Integer values, not null|Integer ID for meal|Unique|primary key|
+|userId|Integer|Integer values, not null|Integer ID for user|Unique|Foreign key in User|
 |name|String|Max length 32, not null|Meal name|n/a|n/a|
 |description|String|Max length 200|Meal name|n/a|n/a|
 
