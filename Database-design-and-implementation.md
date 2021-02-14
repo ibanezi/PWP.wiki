@@ -137,6 +137,15 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |proteins|Float|Float values|Proteins|n/a|n/a|
 |fats|Float|Float values|Fats|n/a|n/a|
 
+### IngredientsInMeal
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
+|mealId|Integer|Integer values, not null|n/a|n/a|Primary key, Foreign key in Meal|
+|ingredientId|Integer|Integer values, not null|n/a|n/a|Primary key, Foreign key in Ingredient|
+|ssize|Float|Float values, not null|n/a|n/a|n/a|
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
