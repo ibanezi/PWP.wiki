@@ -108,13 +108,35 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 ---
 
 :pencil2: *The table can have the following structure*
+### User
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
+|id|Integer|Integer values, not null|Integer ID for user|Unique|primary key|
+|name|String|Max length 32, not null|User name|n/a|n/a|
+
+### Meal
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
+|id|Integer|Integer values, not null|Integer ID for meal|Unique|primary key|
+|name|String|Max length 32, not null|Meal name|n/a|n/a|
+|description|String|Max length 200|Meal name|n/a|n/a|
+
+### Ingredient
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
+|id|Integer|Integer values, not null|Integer ID for ingredient|Unique|primary key|
+|name|String|Max length 32, not null|Ingredient name|n/a|n/a|
+|ssize|Float|Float values, not null|Serving size (g)|n/a|n/a|
+|kcal|Float|Float values, not null|Calories in ingredient|n/a|n/a|
+|carbs|Float|Float values|Carbohydrates|n/a|n/a|
+|proteins|Float|Float values|Proteins|n/a|n/a|
+|fats|Float|Float values|Fats|n/a|n/a|
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
