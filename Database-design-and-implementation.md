@@ -112,27 +112,24 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
-|id|Integer|Integer values, not null|Integer ID for user|Unique|primary key|
+|id|Integer|Integer values, not null|Integer ID for user|Unique|Primary key|
 |name|String|Max length 32, not null|User name|n/a|n/a|
 
 ### Meal
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
-|id|Integer|Integer values, not null|Integer ID for meal|Unique|primary key|
+|id|Integer|Integer values, not null|Integer ID for meal|Unique|Primary key|
 |userId|Integer|Integer values, not null|Integer ID for user|Unique|Foreign key in User|
 |name|String|Max length 32, not null|Meal name|n/a|n/a|
-|description|String|Max length 200|Meal name|n/a|n/a|
+|description|String|Max length 200|Additional information about the meal|n/a|n/a|
 
 ### Ingredient
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
-|id|Integer|Integer values, not null|Integer ID for ingredient|Unique|primary key|
+|id|Integer|Integer values, not null|Integer ID for ingredient|Unique|Primary key|
 |name|String|Max length 32, not null|Ingredient name|n/a|n/a|
-|ssize|Float|Float values, not null|Serving size (g)|n/a|n/a|
+|ssize|Float|Float values, not null|Serving size (g) for one unit of ingredient|n/a|n/a|
 |kcal|Float|Float values, not null|Calories in ingredient|n/a|n/a|
 |carbs|Float|Float values|Carbohydrates|n/a|n/a|
 |proteins|Float|Float values|Proteins|n/a|n/a|
@@ -142,10 +139,9 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |mealId|Integer|Integer values, not null|n/a|n/a|Primary key, Foreign key in Meal|
 |ingredientId|Integer|Integer values, not null|n/a|n/a|Primary key, Foreign key in Ingredient|
-|ssize|Float|Float values, not null|n/a|n/a|n/a|
+|ssize|Float|Float values, not null|The amount of ingredient in meal|n/a|n/a|
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
@@ -283,8 +279,8 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Planning and design|All|6 h|
+||||
+||||
+||||
+||||
