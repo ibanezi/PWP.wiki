@@ -108,22 +108,26 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 ---
 
 :pencil2: *The table can have the following structure*
-### User
+### User  
+Table for storing users. No authentication was planned for the scope of the api project. This was intentionally left for client-side.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Integer values, not null|Integer ID for user|Unique|Primary key|
-|name|String|Max length 32, not null|User name|n/a|n/a|
+|name|String|Max length 32, not null|User name|Unique|n/a|
 
-### Meal
+### Meal  
+Table for storing user's meals. Each meal consists of one or more ingredients.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Integer values, not null|Integer ID for meal|Unique|Primary key|
-|userId|Integer|Integer values, not null|Integer ID for user|Unique|Foreign key in User|
+|userId|Integer|Integer values, not null|Integer ID for user|n/a|Foreign key in User|
 |name|String|Max length 32, not null|Meal name|n/a|n/a|
 |description|String|Max length 200|Additional information about the meal|n/a|n/a|
 
-### Ingredient
+### Ingredient  
+Table for storing ingredient data. Users might interact with ingredients but they are not connected to users.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -135,7 +139,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |proteins|Float|Float values|Proteins|n/a|n/a|
 |fats|Float|Float values|Fats|n/a|n/a|
 
-### IngredientsInMeal
+### IngredientsInMeal  
+Table for connecting meals and each ingredient used in meal. Table allows for querying each meal's ingredients.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
