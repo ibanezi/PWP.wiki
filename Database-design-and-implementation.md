@@ -147,7 +147,8 @@ Table for connecting meals and each ingredient used in meal. Table allows for qu
 |mealId|Integer|Integer values, not null|n/a|n/a|Primary key, Foreign key in Meal|
 |ingredientId|Integer|Integer values, not null|n/a|n/a|Primary key, Foreign key in Ingredient|
 |ssize|Float|Float values, not null|The amount of ingredient in meal|n/a|n/a|
-
+  
+![EntityRelationshipDiagram](https://media.discordapp.net/attachments/801519633554735164/813413850372112464/ERD.png)
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
