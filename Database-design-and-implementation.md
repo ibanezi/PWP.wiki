@@ -114,7 +114,7 @@ Table for storing users. No authentication was planned for the scope of the api 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Integer values, not null|Integer ID for user|Unique|Primary key|
-|name|String|Max length 32, not null|User name|Unique|n/a|
+|name|String|Max length 16, not null|User name|Unique|n/a|
 
 ### Meal  
 Table for storing user's meals. Each meal consists of one or more ingredients.
@@ -122,9 +122,9 @@ Table for storing user's meals. Each meal consists of one or more ingredients.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Integer values, not null|Integer ID for meal|Unique|Primary key|
-|userId|Integer|Integer values, not null|Integer ID for user|n/a|Foreign key in User|
-|name|String|Max length 32, not null|Meal name|n/a|n/a|
-|description|String|Max length 200|Additional information about the meal|n/a|n/a|
+|userId|Integer|Integer values, not null|Integer ID for user|On delete cascade|Foreign key in User|
+|name|String|Max length 50, not null|Meal name|n/a|n/a|
+|description|String|Max length 255|Additional information about the meal|n/a|n/a|
 
 ### Ingredient  
 Table for storing ingredient data. Users might interact with ingredients but they are not connected to users.
@@ -132,7 +132,7 @@ Table for storing ingredient data. Users might interact with ingredients but the
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Integer values, not null|Integer ID for ingredient|Unique|Primary key|
-|name|String|Max length 32, not null|Ingredient name|n/a|n/a|
+|name|String|Max length 50, not null|Ingredient name|n/a|n/a|
 |ssize|Float|Float values, not null|Serving size (g) for one unit of ingredient|n/a|n/a|
 |kcal|Float|Float values, not null|Calories in ingredient|n/a|n/a|
 |carbs|Float|Float values|Carbohydrates|n/a|n/a|
@@ -144,11 +144,11 @@ Table for connecting meals and each ingredient used in meal. Table allows for qu
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|mealId|Integer|Integer values, not null|n/a|n/a|Primary key, Foreign key in Meal|
-|ingredientId|Integer|Integer values, not null|n/a|n/a|Primary key, Foreign key in Ingredient|
+|mealId|Integer|Integer values, not null|n/a|On delete cascade|Primary key, Foreign key in Meal|
+|ingredientId|Integer|Integer values, not null|n/a|On delete cascade|Primary key, Foreign key in Ingredient|
 |ssize|Float|Float values, not null|The amount of ingredient in meal|n/a|n/a|
   
-![EntityRelationshipDiagram](https://media.discordapp.net/attachments/801519633554735164/813413850372112464/ERD.png)
+![EntityRelationshipDiagram](https://media.discordapp.net/attachments/801519633554735164/814250525230497832/ERD.png)
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
@@ -286,7 +286,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Planning and design|All|6 h|
-||||
-||||
+|Models implementation|Niklas|3 h|
+|Unit tests|Niklas|5 h|
 ||||
 ||||
