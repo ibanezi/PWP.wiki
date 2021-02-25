@@ -288,5 +288,5 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |Planning and design|All|6 h|
 |Models implementation|Niklas|3 h|
 |Unit tests|Niklas|5 h|
-||||
+|Unit tests, readme|Bekim|3 h|
 ||||
