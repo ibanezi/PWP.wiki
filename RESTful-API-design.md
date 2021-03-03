@@ -117,8 +117,13 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|User        | /api/user              | Representation of user       |
+|Meal        | /api/user/meal         | Representation of meal       |
+|MealCollection       | /api/user/meals        | Collection of user's meals         |
+|Ingredient  | /api/ingredient        | Representation of ingredient |
+|Ingredients | /api/user/meal/ingredients  | List of ingredients in given meal |
+|IngredientCollection | /api/ingredients     | Collection of all ingredients           |
+
 
 
 :pencil2: *Draw here your state machine diagram*
@@ -159,15 +164,16 @@ You can get a maximum of 0.75 points after completing this section.
 
 ___
 
-:pencil2: *This table might serve you as a guide*
+:pencil2: *TODO: Revise methods*
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|User     |x|||x|x|
+|Meal     |x|x||x|x|
+|MealCollection    |x|||x||
+|Ingredient  |x|x||x|x|
+|Ingredients |x|||x||
+|IngredientCollection |x|x||x|x|
 
 
 
