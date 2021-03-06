@@ -165,17 +165,15 @@ You can get a maximum of 0.75 points after completing this section.
 
 ___
 
-:pencil2: *TODO: Revise methods*
-
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------- |:------:|:-----:|:-------:|:------:|:--------:|
-| All Users		|x|||x||
-| User			|x|x|||x|
-| Meal Collection	|x|||x||
-| Meal			|x|x||x|x|
-| Meal Ingredient	|x|x|||x|
-| Ingredient Collection	|x|||x||
-| Ingredient		|x|x|||x|
+|:------- |:-----:|:-----:|:-----:|:-----:|:-----:|
+| All Users		|Get list of all users|||Add a new user||
+| User			|Get user information|Edit user information|||Delete user|
+| Meal Collection	|Get list of user's meals|||Add a meal||
+| Meal			|Get meal information|Edit meal information||Add ingredient to meal|Delete meal|
+| Meal Ingredient	|Get information of an ingredient in a meal|Edit information of an ingredient in a meal|||Delete ingredient from a meal|
+| Ingredient Collection	|Get list of all ingredients|||Add an ingredient||
+| Ingredient		|Get ingredient information|Edit ingredient information|||Delete ingredient|
 
 
 
