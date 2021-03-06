@@ -116,13 +116,14 @@ You can get a maximum of 2.5 points after completing this section.
 :pencil2: *This table might serve you as a guide*
 
 |  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|User        | /api/user              | Representation of user       |
-|Meal        | /api/user/meal         | Representation of meal       |
-|MealCollection       | /api/user/meals        | Collection of user's meals         |
-|Ingredient  | /api/ingredient        | Representation of ingredient |
-|Ingredients | /api/user/meal/ingredients  | List of ingredients in given meal |
-|IngredientCollection | /api/ingredients     | Collection of all ingredients           |
+|:-------------------- |:-------------|:---------------------|
+| All Users		| /api/users/					| Collection of all users	|
+| User			| /api/users/{user}/				| Representation of user	|
+| Meal Collection	| /api/users/{user}/meals/			| Collection of user's meals	|
+| Meal			| /api/users/{user}/meals/{meal}/		| Representation of meal incl. ingredients	|
+| Meal Ingredient	| /api/users/{user}/meals/{meal}/{ingredient}/	| Representation of ingredient in meal	|
+| Ingredient Collection	| /api/ingredients/				| Collection of all ingredients	|
+| Ingredient		| /api/ingredients/{ingredient}/		| Representation of ingredient	|
 
 
 
@@ -167,13 +168,14 @@ ___
 :pencil2: *TODO: Revise methods*
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|User     |x|||x|x|
-|Meal     |x|x|||x|
-|MealCollection    |x|||x||
-|Ingredient  |x|x|||x|
-|Ingredients |x|||x|x|
-|IngredientCollection |x|||x||
+|:------- |:------:|:-----:|:-------:|:------:|:--------:|
+| All Users		|x|||x||
+| User			|x|x|||x|
+| Meal Collection	|x|||x||
+| Meal			|x|x||x|x|
+| Meal Ingredient	|x|x|||x|
+| Ingredient Collection	|x|||x||
+| Ingredient		|x|x|||x|
 
 
 
