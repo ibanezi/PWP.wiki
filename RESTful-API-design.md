@@ -300,9 +300,18 @@ You can get a maximum of 8.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+**Addressability:**
+Each resource in the API has it's own address. These addresses can be used to identify the desired resource.
 
+**Uniform Interface:**
+The API provides all the information that clients needs to do actions with the API and the client does not need to know anything beforehand.
+API URLs are consistent in the way that resources are accessed. Adding elements in resources are done by the related collection.
 
+**Connectedness:**
+Each resource can be accessed from other resources using links. The links are shown in the API diagram and no resource is isolated.
+
+**Statelessness:**
+The server does not store any sessions. The client is responsible for storing and handling state-related information and the server only cares about incoming data.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
