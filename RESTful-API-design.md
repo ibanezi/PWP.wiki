@@ -169,11 +169,11 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |User     |x|||x|x|
-|Meal     |x|x||x|x|
+|Meal     |x|x|||x|
 |MealCollection    |x|||x||
-|Ingredient  |x|x||x|x|
-|Ingredients |x|||x||
-|IngredientCollection |x|x||x|x|
+|Ingredient  |x|x|||x|
+|Ingredients |x|||x|x|
+|IngredientCollection |x|||x||
 
 
 
