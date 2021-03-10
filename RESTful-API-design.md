@@ -129,6 +129,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 
+<img src="https://media.discordapp.net/attachments/801519633554735164/819251205585764392/API_diagram.png"></img>
 
 
 ## Uniform interface
