@@ -121,7 +121,6 @@ You can get a maximum of 2.5 points after completing this section.
 | User			| /api/users/{user}/				| Representation of user	|
 | Meal Collection	| /api/users/{user}/meals/			| Collection of user's meals	|
 | Meal			| /api/users/{user}/meals/{meal}/		| Representation of meal incl. ingredients	|
-| Meal Ingredient	| /api/users/{user}/meals/{meal}/{ingredient}/	| Representation of ingredient in meal	|
 | Ingredient Collection	| /api/ingredients/				| Collection of all ingredients	|
 | Ingredient		| /api/ingredients/{ingredient}/		| Representation of ingredient	|
 
@@ -129,7 +128,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 
-<img src="https://media.discordapp.net/attachments/801519633554735164/819251205585764392/API_diagram.png"></img>
+<img src="https://media.discordapp.net/attachments/801519633554735164/820310444542787584/API_diagram.png"></img>
 
 
 ## Uniform interface
