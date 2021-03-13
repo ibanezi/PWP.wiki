@@ -171,7 +171,6 @@ ___
 | User			|Get user information|Edit user information|||Delete user|
 | Meal Collection	|Get list of user's meals|||Add a meal||
 | Meal			|Get meal information|Edit meal information||Add ingredient to meal|Delete meal|
-| Meal Ingredient	|Get information of an ingredient in a meal|Edit information of an ingredient in a meal|||Delete ingredient from a meal|
 | Ingredient Collection	|Get list of all ingredients|||Add an ingredient||
 | Ingredient		|Get ingredient information|Edit ingredient information|||Delete ingredient|
 
