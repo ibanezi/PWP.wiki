@@ -312,7 +312,6 @@ The server does not store any sessions. The client is responsible for storing an
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Design and meetings|All|30 h| 
+|API documentation|Bekim|3 h| 
+|Wiki writing|Bekim, Niklas|3 h|
