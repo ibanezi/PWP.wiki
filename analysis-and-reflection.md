@@ -204,6 +204,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 The course material was very well done and it helped immensely when we needed some guidance, for example when creating test cases for resources.
 The switch from Apiary for API documentation was also a welcome surprise.
+Ability to choose between single and multiple deadlines is a good option and enables multiple ways of working and fits to different schedules and situations.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
