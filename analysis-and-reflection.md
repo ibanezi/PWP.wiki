@@ -78,6 +78,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
+The API implemented in this project is quite barebone and provides the minimum functionality required. The API could be further improved and tests could also be done to achieve better coverage.
+
+We did not implement any clients for this project. In the future, a simple client could be implemented to serve basic functionality between the user and server.
 
 
 ## Lessons learnt
@@ -117,7 +120,9 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
+We learned that the database needs to be designed mindfully. The 'Meal' resource that in this project is quite the monster as it has dependencies to both the 'User' and 'Ingredient'. This would have been better to design in a more straightforward way as the current implementation made the resource creation and testing quite difficult.
 
+When developing the methods for resources, it was better to just start working on them and slowly but surely create a working implementation by iterating. This helped to divide the workload as we could just focus on one or two methods/resources at a time.
 
 ## Comments about the project
 
@@ -156,6 +161,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
+As mentioned earlier, the project implemented is a very rudimentary and barebone version of the project we envisioned at the start. The easiest part of this project was to create the database models and requires API resources. The hardest part was to implement the resources and tests for the resources.
+ 
+Another problem was that we started this project in 2021, then didn't do anything at all, and then finally continued in 2023 due to necessity. The long break caused several hiccups as we had to spend several days to remember what we had done previously and what needs to be done.
 
 
 ## Comments about the course
@@ -194,6 +202,8 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil2: *Write here your text*
 
+The course material was very well done and it helped immensely when we needed some guidance, for example when creating test cases for resources.
+The switch from Apiary for API documentation was also a welcome surprise.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
