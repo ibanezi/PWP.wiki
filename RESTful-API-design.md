@@ -246,9 +246,10 @@ You can get a maximum of 13.75 points in this section:
 ---
 
 
-
+DEPRECATED:
 <a href="https://calorietracker.docs.apiary.io/#/">CalorieTracker REST API</a>
 
+For API documentation, see README.
 
 ## REST conformance
 
