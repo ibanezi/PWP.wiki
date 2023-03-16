@@ -77,6 +77,15 @@ A list of all implemented resources. Consider that not all resources that you ha
 :pencil2: *Write here your text*
 
 
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------- |:-----:|:-----:|:-----:|:-----:|:-----:|
+| All Users		|x|||x||
+| User			|x|x|||x|
+| Meal Collection	|x|||x||
+| Meal			|x|x|||x|
+| Ingredient Collection	|x|||x||
+| Ingredient		|x|x|||x|
+
 
 ## Resources implementation
 <details>
